@@ -18,6 +18,7 @@ Dense Text Retrieval (DTR) aims to overcome the limitations of sparse retrieval 
 
 | Model | Language | Size | Year |
 |---|---|---|---|
+| [📄](https://aclanthology.org/2025.emnlp-main.963/) [ExpandR](https://github.com/NEUIR/ExpandR) | 🇬🇧  |  | 2025 |
 | [📄](https://arxiv.org/pdf/2004.04906) DPR | 🇬🇧  |  | 2020 |
 | [📄](https://arxiv.org/pdf/1906.00300) ORQA | 🇬🇧  |  | 2019 |
 | [📄](https://arxiv.org/pdf/1704.00051.pdf) DrQA | 🇬🇧  |  | 2017 |
